@@ -37,3 +37,4 @@ dependencies {
 
     testImplementation("junit:junit:4.12")
 }
+configurations.all { resolutionStrategy.force("org.springframework:spring-web:6.0.23") }
