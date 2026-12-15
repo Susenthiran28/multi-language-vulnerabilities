@@ -18,3 +18,5 @@ gem "sinatra", "2.0.1"        # CVE-2018-11627 - XSS in 404 page
 group :development, :test do
   gem "rspec", "3.8.0"
 end
+gem 'actionview', '8.0.5.2'
+gem 'activesupport', '8.0.5.2'
